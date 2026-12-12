@@ -1,0 +1,351 @@
+{
+  "base": "http://127.0.0.1:8051",
+  "catalogue": {
+    "cards": {
+      "Mysz komputerowa": 1,
+      "Podkładka pod mysz": 1
+    },
+    "screenshot": "zrzuty_lab4/19_produkty_testowe.png",
+    "lab3": {
+      "naglowek_LAB3": true,
+      "sekcja_atrybutow": true,
+      "atrybuty": [
+        "Model",
+        "Okres gwarancji",
+        "Producent",
+        "Kraj produkcji"
+      ]
+    },
+    "http500": [],
+    "js_errors": [],
+    "missing_resources": 4
+  },
+  "tests": [
+    {
+      "id": "T01",
+      "input": [],
+      "expected": {
+        "items": [],
+        "total": "0.00",
+        "message": "Dodaj jeszcze 200.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [],
+        "total": "0.00",
+        "message": "Dodaj jeszcze 200.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": true
+      },
+      "screenshot": "zrzuty_lab4/20_test_koszyk_0.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 0,
+      "status": "PASS"
+    },
+    {
+      "id": "T02",
+      "input": [
+        [
+          "Mysz komputerowa",
+          1
+        ]
+      ],
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00",
+        "message": "Dodaj jeszcze 50.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00",
+        "message": "Dodaj jeszcze 50.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": false
+      },
+      "screenshot": "zrzuty_lab4/21_test_koszyk_150.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 4,
+      "status": "PASS"
+    },
+    {
+      "id": "T03",
+      "input": [
+        [
+          "Mysz komputerowa",
+          1
+        ],
+        [
+          "Podkładka pod mysz",
+          1
+        ]
+      ],
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            1
+          ]
+        ],
+        "total": "200.00",
+        "message": "Gratulacje! Przysługuje Ci darmowa dostawa."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            1
+          ]
+        ],
+        "total": "200.00",
+        "message": "Gratulacje! Przysługuje Ci darmowa dostawa.",
+        "message_count": 1,
+        "empty_text": false
+      },
+      "screenshot": "zrzuty_lab4/22_test_koszyk_200.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 10,
+      "status": "PASS"
+    },
+    {
+      "id": "T04",
+      "input": [
+        [
+          "Mysz komputerowa",
+          1
+        ],
+        [
+          "Podkładka pod mysz",
+          2
+        ]
+      ],
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            2
+          ]
+        ],
+        "total": "250.00",
+        "message": "Gratulacje! Przysługuje Ci darmowa dostawa."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            2
+          ]
+        ],
+        "total": "250.00",
+        "message": "Gratulacje! Przysługuje Ci darmowa dostawa.",
+        "message_count": 1,
+        "empty_text": false
+      },
+      "screenshot": "zrzuty_lab4/23_test_koszyk_250.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 16,
+      "status": "PASS"
+    },
+    {
+      "id": "T05",
+      "input": [
+        [
+          "Mysz komputerowa",
+          2
+        ]
+      ],
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00",
+        "message": "Gratulacje! Przysługuje Ci darmowa dostawa."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00",
+        "message": "Gratulacje! Przysługuje Ci darmowa dostawa.",
+        "message_count": 1,
+        "empty_text": false
+      },
+      "screenshot": null,
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 8,
+      "status": "PASS"
+    },
+    {
+      "id": "T06",
+      "input": "zmiana ilości myszy 1 → 2 (pole ilości + Update)",
+      "before": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00"
+      },
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00",
+        "message": "Gratulacje! Przysługuje Ci darmowa dostawa."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00",
+        "message": "Gratulacje! Przysługuje Ci darmowa dostawa.",
+        "message_count": 1,
+        "empty_text": false
+      },
+      "ajax": [
+        {
+          "status": 200,
+          "json": true,
+          "xhr": true,
+          "message_count_in_json": 1
+        }
+      ],
+      "no_reload": true,
+      "screenshot": "zrzuty_lab4/24_test_ajax_150_300.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 5,
+      "status": "PASS"
+    },
+    {
+      "id": "T07",
+      "input": "zmiana ilości myszy 2 → 1 (pole ilości + Update)",
+      "before": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00"
+      },
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00",
+        "message": "Dodaj jeszcze 50.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00",
+        "message": "Dodaj jeszcze 50.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": false
+      },
+      "ajax": [
+        {
+          "status": 200,
+          "json": true,
+          "xhr": true,
+          "message_count_in_json": 1
+        }
+      ],
+      "no_reload": true,
+      "screenshot": "zrzuty_lab4/25_test_ajax_300_150.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 6,
+      "status": "PASS"
+    },
+    {
+      "id": "T08",
+      "input": "usunięcie ostatniego produktu (link Remove)",
+      "before": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00"
+      },
+      "expected": {
+        "items": [],
+        "total": "0.00",
+        "message": "Dodaj jeszcze 200.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [],
+        "total": "0.00",
+        "message": "Dodaj jeszcze 200.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": true
+      },
+      "ajax": [
+        {
+          "status": 200,
+          "json": true,
+          "xhr": true,
+          "message_count_in_json": 1
+        }
+      ],
+      "no_reload": true,
+      "screenshot": "zrzuty_lab4/26_test_ajax_usuniecie.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 6,
+      "status": "PASS"
+    }
+  ]
+}

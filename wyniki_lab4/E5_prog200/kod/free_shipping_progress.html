@@ -1,0 +1,9 @@
+<div id="free-shipping-progress" class="alert alert-info">
+    {% if free_shipping_achieved %}
+        Gratulacje! Przysługuje Ci darmowa dostawa.
+    {% else %}
+        Dodaj jeszcze
+        {{ free_shipping_remaining|floatformat:2 }} zł,
+        aby otrzymać darmową dostawę.
+    {% endif %}
+</div>

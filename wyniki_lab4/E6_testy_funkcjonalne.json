@@ -1,0 +1,629 @@
+{
+  "base": "http://127.0.0.1:8052",
+  "lab3": {
+    "status": 200,
+    "naglowek_LAB3": true,
+    "sekcja_atrybutow": true,
+    "atrybuty": [
+      "Model",
+      "Okres gwarancji",
+      "Producent",
+      "Kraj produkcji"
+    ],
+    "komunikat_poza_koszykiem": 0,
+    "http500": [],
+    "js_errors": [],
+    "katalog_komunikat": 0
+  },
+  "tests": [
+    {
+      "id": "T09",
+      "input": [],
+      "expected": {
+        "items": [],
+        "total": "0.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 250.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [],
+        "total": "0.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 250.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": true,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "screenshot": "zrzuty_lab4/31_koszyk_0_prog250.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 0,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T10",
+      "input": [
+        [
+          "Podkładka pod mysz",
+          1
+        ]
+      ],
+      "expected": {
+        "items": [
+          [
+            "Podkładka pod mysz",
+            1
+          ]
+        ],
+        "total": "50.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 200.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [
+          [
+            "Podkładka pod mysz",
+            1
+          ]
+        ],
+        "total": "50.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 200.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": false,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "screenshot": null,
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 4,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T11",
+      "input": [
+        [
+          "Mysz komputerowa",
+          1
+        ]
+      ],
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 100.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 100.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": false,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "screenshot": "zrzuty_lab4/32_koszyk_150_prog250.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 4,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T12",
+      "input": [
+        [
+          "Mysz komputerowa",
+          1
+        ],
+        [
+          "Podkładka pod mysz",
+          1
+        ]
+      ],
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            1
+          ]
+        ],
+        "total": "200.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 50.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            1
+          ]
+        ],
+        "total": "200.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 50.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": false,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "screenshot": "zrzuty_lab4/33_koszyk_200_prog250.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 10,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T13",
+      "input": [
+        [
+          "Mysz komputerowa",
+          1
+        ],
+        [
+          "Podkładka pod mysz",
+          2
+        ]
+      ],
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            2
+          ]
+        ],
+        "total": "250.00",
+        "message": "Darmowa dostawa od 250.00 zł. Gratulacje! Przysługuje Ci darmowa dostawa."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            2
+          ]
+        ],
+        "total": "250.00",
+        "message": "Darmowa dostawa od 250.00 zł. Gratulacje! Przysługuje Ci darmowa dostawa.",
+        "message_count": 1,
+        "empty_text": false,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "screenshot": "zrzuty_lab4/34_koszyk_250_prog250.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 16,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T14",
+      "input": [
+        [
+          "Mysz komputerowa",
+          2
+        ]
+      ],
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00",
+        "message": "Darmowa dostawa od 250.00 zł. Gratulacje! Przysługuje Ci darmowa dostawa."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00",
+        "message": "Darmowa dostawa od 250.00 zł. Gratulacje! Przysługuje Ci darmowa dostawa.",
+        "message_count": 1,
+        "empty_text": false,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "screenshot": "zrzuty_lab4/35_koszyk_300_prog250.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 8,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T15",
+      "input": "AJAX: mysz 1 → 2 (Update), 150 → 300 zł",
+      "before": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00"
+      },
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00",
+        "message": "Darmowa dostawa od 250.00 zł. Gratulacje! Przysługuje Ci darmowa dostawa."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00",
+        "message": "Darmowa dostawa od 250.00 zł. Gratulacje! Przysługuje Ci darmowa dostawa.",
+        "message_count": 1,
+        "empty_text": false,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "ajax": [
+        {
+          "status": 200,
+          "json": true,
+          "xhr": true,
+          "message_count_in_json": 1
+        }
+      ],
+      "no_reload": true,
+      "screenshot": null,
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 5,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true,
+        "ajax_200_json_xhr": true,
+        "ajax_jeden_komunikat_w_json": true,
+        "bez_przeladowania": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T16",
+      "input": "AJAX: mysz 2 → 1 (Update), 300 → 150 zł",
+      "before": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            2
+          ]
+        ],
+        "total": "300.00"
+      },
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 100.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 100.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": false,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "ajax": [
+        {
+          "status": 200,
+          "json": true,
+          "xhr": true,
+          "message_count_in_json": 1
+        }
+      ],
+      "no_reload": true,
+      "screenshot": null,
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 6,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true,
+        "ajax_200_json_xhr": true,
+        "ajax_jeden_komunikat_w_json": true,
+        "bez_przeladowania": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T17",
+      "input": "AJAX: usunięcie myszy (Remove), 150 → 0 zł",
+      "before": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ]
+        ],
+        "total": "150.00"
+      },
+      "expected": {
+        "items": [],
+        "total": "0.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 250.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [],
+        "total": "0.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 250.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": true,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "ajax": [
+        {
+          "status": 200,
+          "json": true,
+          "xhr": true,
+          "message_count_in_json": 1
+        }
+      ],
+      "no_reload": true,
+      "screenshot": null,
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 6,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true,
+        "ajax_200_json_xhr": true,
+        "ajax_jeden_komunikat_w_json": true,
+        "bez_przeladowania": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T18",
+      "input": "AJAX: podkładka 1 → 2 (Update), 200 → 250 zł",
+      "before": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            1
+          ]
+        ],
+        "total": "200.00"
+      },
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            2
+          ]
+        ],
+        "total": "250.00",
+        "message": "Darmowa dostawa od 250.00 zł. Gratulacje! Przysługuje Ci darmowa dostawa."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            2
+          ]
+        ],
+        "total": "250.00",
+        "message": "Darmowa dostawa od 250.00 zł. Gratulacje! Przysługuje Ci darmowa dostawa.",
+        "message_count": 1,
+        "empty_text": false,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "ajax": [
+        {
+          "status": 200,
+          "json": true,
+          "xhr": true,
+          "message_count_in_json": 1
+        }
+      ],
+      "no_reload": true,
+      "screenshot": "zrzuty_lab4/36_ajax_200_250.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 11,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true,
+        "ajax_200_json_xhr": true,
+        "ajax_jeden_komunikat_w_json": true,
+        "bez_przeladowania": true
+      },
+      "status": "PASS"
+    },
+    {
+      "id": "T19",
+      "input": "AJAX: podkładka 2 → 1 (Update), 250 → 200 zł",
+      "before": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            2
+          ]
+        ],
+        "total": "250.00"
+      },
+      "expected": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            1
+          ]
+        ],
+        "total": "200.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 50.00 zł, aby otrzymać darmową dostawę."
+      },
+      "actual": {
+        "items": [
+          [
+            "Mysz komputerowa",
+            1
+          ],
+          [
+            "Podkładka pod mysz",
+            1
+          ]
+        ],
+        "total": "200.00",
+        "message": "Darmowa dostawa od 250.00 zł. Dodaj jeszcze 50.00 zł, aby otrzymać darmową dostawę.",
+        "message_count": 1,
+        "empty_text": false,
+        "threshold_info": "Darmowa dostawa od 250.00 zł."
+      },
+      "ajax": [
+        {
+          "status": 200,
+          "json": true,
+          "xhr": true,
+          "message_count_in_json": 1
+        }
+      ],
+      "no_reload": true,
+      "screenshot": "zrzuty_lab4/37_ajax_250_200.png",
+      "http500": [],
+      "js_errors": [],
+      "missing_resources": 12,
+      "checks": {
+        "zawartosc": true,
+        "wartosc": true,
+        "komunikat": true,
+        "informacja_o_progu": true,
+        "jeden_komunikat": true,
+        "brak_http500": true,
+        "brak_wyjatkow_js": true,
+        "ajax_200_json_xhr": true,
+        "ajax_jeden_komunikat_w_json": true,
+        "bez_przeladowania": true
+      },
+      "status": "PASS"
+    }
+  ]
+}
